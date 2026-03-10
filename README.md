@@ -37,8 +37,7 @@ Visit our portfolio to see before and after editing examples.
 
 ## Contact
 
-Website: https://yourwebsite.com
-Email: [info@yourcompany.com](mailto:info@yourcompany.com)
+Website:(https://clippingpathstudio.com/)
 
 ---
 
